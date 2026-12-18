@@ -15,6 +15,10 @@ A FastAPI + PostgreSQL backend and a Flutter app for Android and Windows. Tesser
 Built with Unity 6 and URP, with locomotion and teleportation through the XR Interaction Toolkit and OpenXR, animated visitors, a physics playground and spatial audio.
 `Unity` `C#` `XR Interaction Toolkit` `OpenXR`
 
+**[AI Resume Analyzer](https://github.com/SarvethElionisAE5087/ai-resume-analyzer)** (ASTRA): checks a PDF resume against a job description.
+A Flask web app that extracts resume text with PyMuPDF, maps each job requirement to evidence in the resume with section-aware skill detection and Gemini, and gives an explainable weighted fit score with an action plan. It has 56 tests.
+`Python` `Flask` `PyMuPDF` `Gemini API` `SQLite`
+
 **EV Battery Analyzer** (team project): battery health analytics.
 A Streamlit app that predicts EV battery state of health and screens packs for second-life use from lab check-ups and BMS telemetry. It reports remaining-useful-life trends only when measured capacity history supports them.
 `Python` `scikit-learn` `Streamlit`
@@ -26,11 +30,9 @@ It runs battery-fleet dispatch that protects critical facilities first, outage-r
 
 ### Other builds
 
-- **AI Resume Analyzer**: extracts text from PDF resumes with PyPDF2, detects technical skills and scores resume strength. `Python`
 - **Smart Dustbin**: a touchless ESP32 bin. Ultrasonic and IR sensors open the lid with a servo, and LEDs show the fill level. `ESP32` `C++`
 - **Digital Business Platform**: a responsive business website with product galleries and a customer inquiry flow. `HTML` `CSS` `JavaScript`
 - **GridPulse Mesh** (concept): an offline LoRa mesh for frequency-responsive load flexibility on rural agricultural feeders.
-- **[Sales Data EDA](https://github.com/SarvethElionisAE5087/sales-data-eda)**: exploratory analysis of product sales by product, category, city and month. `Pandas` `Seaborn`
 
 ## Experience
 
