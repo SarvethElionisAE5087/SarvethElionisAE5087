@@ -1,7 +1,6 @@
 # Mugesh M
 
-Third-year Computer Science and Engineering student at Sathyabama Institute of Science and Technology, Chennai, and a Technical Team Lead in the college Science Club.
-I build full-stack apps with FastAPI and Flutter, VR experiences in Unity, ESP32 IoT devices and applied AI tools.
+3rd-year CSE @ Sathyabama · Technical Team Lead, Science Club · Building full-stack apps (FastAPI, Flutter), Unity XR, ESP32 IoT and applied AI
 
 📍 Chennai, Tamil Nadu, India · [LinkedIn](https://www.linkedin.com/in/mugesh-m5168)
 
