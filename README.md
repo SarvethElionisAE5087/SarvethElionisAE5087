@@ -49,9 +49,6 @@ It runs battery-fleet dispatch that protects critical facilities first, outage-r
 - Lead technical teams for student events, and coordinate volunteers and logistics.
 - Support hands-on workshops with the faculty coordinators.
 
-**Technical & Administrative Support**, 4M Glass Tech · Apr 2023 – present
-- Manage digital records, invoice generation, accounting data and compliance documentation.
-- Run email workflows and the day-to-day technical systems.
 
 ## Education and practice
 
